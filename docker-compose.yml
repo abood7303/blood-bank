@@ -1,0 +1,64 @@
+services:
+  # PHP Service
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        user: abood
+        uid: 1000
+    image: nabd-al-hayat-app
+    container_name: nabd-al-hayat-app
+    restart: unless-stopped
+    tty: true
+    environment:
+      SERVICE_NAME: app
+      SERVICE_TAGS: dev
+    working_dir: /var/www
+    volumes:
+      - ./:/var/www
+    networks:
+      - nabd-network
+
+  # Nginx Service
+  nginx:
+    image: nginx:alpine
+    container_name: nabd-al-hayat-nginx
+    restart: unless-stopped
+    tty: true
+    ports:
+      - "8000:80"
+      - "443:443"
+    volumes:
+      - ./:/var/www
+      - ./docker-compose/nginx:/etc/nginx/conf.d/
+    networks:
+      - nabd-network
+
+  # MySQL Service
+  db:
+    image: mysql:8.0
+    container_name: nabd-al-hayat-db
+    restart: unless-stopped
+    tty: true
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: blood_bank
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_PASSWORD: root
+      MYSQL_USER: abood
+      SERVICE_TAGS: dev
+      SERVICE_NAME: mysql
+    volumes:
+      - dbdata:/var/lib/mysql
+    networks:
+      - nabd-network
+
+networks:
+  nabd-network:
+    driver: bridge
+
+volumes:
+  dbdata:
+    driver: local

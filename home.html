@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>نبض الحياة - The Vital Pulse</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, .brand-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-header {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-secondary-fixed": "#002105",
+                "on-primary-fixed": "#410003",
+                "tertiary": "#4e5050",
+                "error": "#ba1a1a",
+                "tertiary-fixed-dim": "#c6c6c7",
+                "primary-fixed": "#ffdad6",
+                "on-primary-container": "#ffe0dd",
+                "secondary": "#126d27",
+                "on-primary": "#ffffff",
+                "on-error-container": "#93000a",
+                "surface-container-low": "#f3f3f3",
+                "background": "#f9f9f9",
+                "on-secondary-fixed-variant": "#005318",
+                "on-secondary-container": "#19722b",
+                "outline-variant": "#e4beba",
+                "on-primary-fixed-variant": "#93000e",
+                "on-tertiary": "#ffffff",
+                "primary": "#a20513",
+                "on-tertiary-container": "#e7e7e7",
+                "inverse-surface": "#2f3131",
+                "on-secondary": "#ffffff",
+                "primary-container": "#c62828",
+                "surface-bright": "#f9f9f9",
+                "error-container": "#ffdad6",
+                "on-error": "#ffffff",
+                "surface-container-high": "#e8e8e8",
+                "primary-fixed-dim": "#ffb4ac",
+                "outline": "#8f706c",
+                "secondary-container": "#9cf49c",
+                "surface-dim": "#dadada",
+                "on-tertiary-fixed-variant": "#454747",
+                "on-surface-variant": "#5b403d",
+                "tertiary-container": "#666868",
+                "secondary-fixed-dim": "#83da85",
+                "surface-container": "#eeeeee",
+                "on-surface": "#1a1c1c",
+                "tertiary-fixed": "#e2e2e2",
+                "on-background": "#1a1c1c",
+                "on-tertiary-fixed": "#1a1c1c",
+                "surface-container-lowest": "#ffffff",
+                "secondary-fixed": "#9ff79f",
+                "inverse-primary": "#ffb4ac",
+                "surface": "#f9f9f9",
+                "surface-tint": "#b91d20",
+                "surface-variant": "#e2e2e2",
+                "surface-container-highest": "#e2e2e2",
+                "inverse-on-surface": "#f1f1f1"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+</head>
+<body class="text-on-surface antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto rtl">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-bold text-red-700 dark:text-red-500 tracking-tighter brand-font" href="#">The Vital Pulse</a>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-red-700 dark:text-red-400 font-bold border-b-2 border-red-700 dark:border-red-400 pb-1" href="#">الرئيسية</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-red-600 dark:hover:text-red-300 transition-colors" href="#">عن المنصة</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-red-600 dark:hover:text-red-300 transition-colors" href="#">تواصل معنا</a>
+</nav>
+</div>
+<div class="flex gap-4">
+<button class="hidden md:block px-5 py-2 text-red-700 dark:text-red-500 font-semibold hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all scale-95 active:scale-90">ابحث عن متبرع</button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-lg font-bold shadow-md hover:brightness-110 transition-all scale-95 active:scale-90">تبرع الآن</button>
+</div>
+</div>
+</header>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden bg-surface">
+<div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
+<div class="absolute top-20 left-10 w-64 h-64 bg-primary rounded-full blur-[120px]"></div>
+<div class="absolute bottom-20 right-10 w-96 h-96 bg-secondary rounded-full blur-[150px]"></div>
+</div>
+<div class="container mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 text-right">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-error-container text-on-error-container text-xs font-bold mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">emergency_home</span>
+                        حالة طارئة: مطلوب متبرعين فصيلة O- في صنعاء
+                    </div>
+<h1 class="text-5xl lg:text-7xl font-extrabold text-on-surface leading-tight mb-6">
+                        تبرع بالدم <br/>
+<span class="text-primary bg-clip-text">وأنقذ حياة</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-2xl mb-10 leading-relaxed">
+                        منصة نبض الحياة هي المبادرة الرقمية الأولى في اليمن لربط المتبرعين بالمحتاجين. خطوة بسيطة منك قد تكون الأمل الأخير لغيرك.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary text-lg px-10 py-4 rounded-xl font-bold shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all flex items-center gap-3">
+<span class="material-symbols-outlined">favorite</span>
+                            سجل كمتبرع الآن
+                        </button>
+<button class="bg-surface-container-high text-primary text-lg px-10 py-4 rounded-xl font-bold hover:bg-surface-container-highest transition-all flex items-center gap-3">
+<span class="material-symbols-outlined">search</span>
+                            ابحث عن متبرع
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-square rounded-[3rem] overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="Modern healthcare interior with soft lighting, clinical equipment, and a warm compassionate atmosphere for blood donation services" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh-9WEhG__oAqIZ9HfepAK6n-fkZXDggUMyqgPWcUtnFB3HTk1Yhc7FWBu4-k9xji0XZNC7j7ktYZZ2kbdzeDwXamZETo3KWDTjQW97Kjo8q6Qk5toUMNmCqugwoPSwte4Zg-MhBPgOhaEY1Ye5x3EGMyon0jNkWacgyOboRarHbfMx9S9fhrFXMdDeAxiNX_34djQx6t29cVUWDSEQCPFGNf5gkg28V7O4L0-hsMJO6ThnYPkZ_hYA4piFhMVrS2AqLaHYNpebdo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+</div>
+<!-- Floating Stat Card -->
+<div class="absolute -bottom-6 -right-6 bg-surface-container-lowest p-6 rounded-2xl shadow-xl flex items-center gap-4 border border-outline-variant/10">
+<div class="w-12 h-12 bg-secondary/10 text-secondary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">ecg_heart</span>
+</div>
+<div>
+<p class="text-sm text-on-surface-variant">تم إنقاذ أكثر من</p>
+<p class="text-2xl font-bold text-on-surface">1,240 حياة</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Stats Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="container mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold mb-4">أرقام تصنع الفرق</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">نحن نؤمن بأن كل قطرة دم هي قصة نجاح جديدة. تتبع معنا الأثر الذي نحدثه سوياً في مجتمعنا اليمني.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-3xl flex flex-col justify-between hover:shadow-lg transition-all border border-transparent hover:border-outline-variant/20">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">group</span>
+<div>
+<p class="text-5xl font-extrabold mb-2">5,430+</p>
+<p class="text-lg text-on-surface-variant font-medium">متبرع مسجل</p>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-8 rounded-3xl flex flex-col justify-between hover:scale-[1.02] transition-all">
+<span class="material-symbols-outlined text-4xl mb-6">medical_services</span>
+<div>
+<p class="text-4xl font-bold mb-2">890</p>
+<p class="opacity-80">طلب نشط حالياً</p>
+</div>
+</div>
+<div class="bg-secondary text-on-secondary p-8 rounded-3xl flex flex-col justify-between hover:scale-[1.02] transition-all">
+<span class="material-symbols-outlined text-4xl mb-6">verified_user</span>
+<div>
+<p class="text-4xl font-bold mb-2">100%</p>
+<p class="opacity-80">مجاني للأبد</p>
+</div>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest p-10 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-8 border border-outline-variant/10">
+<div class="max-w-md">
+<h3 class="text-2xl font-bold mb-3">تغطية شاملة لجميع المحافظات</h3>
+<p class="text-on-surface-variant">نعمل في صنعاء، عدن، تعز، وجميع المدن اليمنية لضمان وصول المساعدة في أسرع وقت ممكن.</p>
+</div>
+<div class="flex -space-x-4 rtl:space-x-reverse">
+<img class="w-14 h-14 rounded-full border-4 border-surface-container-lowest object-cover" data-alt="Portrait of a smiling young Yemeni man representing a donor profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM9WD2-rufNoUKYjaEkvgCBX5ARfLrNMgltvGk4R1xFIXtyeTt_dKrcNrcNny5dsy3SEVF_skiy7tDUId6WDGlnuBNEjvj11B_7dXKEHP89Zd2es7CIUKzAxqg4l5Tb5l-7w1SO_rRcdKy9uGP44Lq2LjXeGtYuAQudUcGrVjvwu1rTYafYKt5-_NNYdKXMRtMiwNr9lXZbw_klQYOpgNZQ6euR1pITYy2mDBz_OyBw837oP9QDDI0aofaw0Pe2zVgpDvzKzhd0Mc"/>
+<img class="w-14 h-14 rounded-full border-4 border-surface-container-lowest object-cover" data-alt="Portrait of a smiling young Yemeni woman representing a healthcare volunteer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg0xceGF-vlCxPmtTo5JK5Pcmvgc04R7B4hq_PF0k3tA0O9pqTiTss_EOpercHQvBp3pul3VghinEy1H42O20wz6V0X_QO2rYmK3LVxKY9a_MlyuBm7N0AOjvpP3u1_JbOBhHSVOyWF2_X2VSfoJ-lCF7FjVeO35xejY66dcPwHtsB64b0cOHJ6aJYFDbEtv4eDREgVDZUJyaDtPGNus6gbCVYMeZVI2oHRsJPFl3OptzRhFAi8p1BeQ1KDjVWG05_sRkqkfsou2I"/>
+<img class="w-14 h-14 rounded-full border-4 border-surface-container-lowest object-cover" data-alt="Portrait of an elderly man with a kind expression representing the community" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBzl2Yxlnr1ucU38AKyaNSlQquEC9aZqMR6r6G0qMQ-0OYDXrvx6cJGx2UUbht9yMEFHr6tsxUbz33wdUV2-1EFJ2Vuu-vvtuLmn_zzLJ_4-6PTIew-sAVXMSHK95gkgPrn_y0CgqDRBxfl8-5M-FzyXoSyUxNtG1K1lS1x3nROvkgmu3tAfqeiFMztElSeeo-xF2nCXCk5cCXINj3mSM_4lojrglkUsbVPVnSErR5fjEBx9GpJ5IoWqYgbVymFJ9P58muGzDmywM"/>
+<div class="w-14 h-14 rounded-full border-4 border-surface-container-lowest bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-sm">+2k</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Information/Features Section -->
+<section class="py-24 bg-surface">
+<div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1">
+<div class="grid grid-cols-1 gap-12">
+<div class="flex gap-6 items-start">
+<div class="w-14 h-14 shrink-0 bg-primary-container/20 text-primary rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">سرعة الاستجابة</h4>
+<p class="text-on-surface-variant">نظام تنبيهات ذكي يرسل طلبات الاستغاثة للمتبرعين القريبين جغرافياً من الحالة فوراً.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-14 h-14 shrink-0 bg-secondary/10 text-secondary rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">خصوصية تامة</h4>
+<p class="text-on-surface-variant">بياناتك الشخصية في أمان. نحن نقوم بدور الوسيط الآمن بينك وبين من يحتاج المساعدة.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-14 h-14 shrink-0 bg-tertiary/10 text-tertiary rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">سجل تبرعاتك</h4>
+<p class="text-on-surface-variant">تابع تاريخ تبرعاتك واحصل على شارات تقديرية ومواعيد تذكير للتبرع القادم.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-4xl font-bold mb-6 leading-tight">لماذا منصة نبض الحياة؟</h2>
+<p class="text-on-surface-variant text-lg mb-8">
+                        في ظل الظروف الراهنة التي يمر بها اليمن، يصبح الحصول على متبرع بالدم في الوقت المناسب تحدياً كبيراً. هدفنا هو إلغاء هذا التحدي عبر التكنولوجيا.
+                    </p>
+<div class="bg-surface-container-low p-8 rounded-3xl border-r-4 border-primary">
+<p class="italic text-lg text-on-surface leading-relaxed">
+                            "التبرع بالدم ليس مجرد إجراء طبي، بل هو أرقى أنواع التكافل الاجتماعي الذي يتميز به الشعب اليمني."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 container mx-auto px-6">
+<div class="bg-zinc-900 rounded-[3rem] p-12 lg:p-20 relative overflow-hidden text-center text-white">
+<div class="absolute inset-0 opacity-20">
+<img class="w-full h-full object-cover grayscale" data-alt="Abstract medical background with red and white lighting and microscopic patterns, representing life and vitality" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6SnqVy9BLmYWHnojUH7Lx5j5p-LX8TQtAUzAgiEk0uJLdWkvnFP-laIJHJW6SzoCs3V2foAlLZZ6bdmC997lBiIzq3jsPDEUlkmnM6gmcYOVB44hGs5d5kquRZ5PZ56FEJ8WVLH9ALWsU2FdqRraHk9fSD1vpTOPDbssM0TVLwhodna0464hzhUBGsNEIx9B5FFsF9WtvfC2pxFOEK5q-YCsPrFh5wHC54J2WJIud5sHCpG0T1mcF-GhOw0LbVvVQv9Z9NfpNAM0"/>
+</div>
+<div class="relative z-10">
+<h2 class="text-4xl lg:text-5xl font-extrabold mb-8">هل أنت مستعد لتكون بطلاً؟</h2>
+<p class="text-xl opacity-80 max-w-2xl mx-auto mb-12">
+                        انضم إلى آلاف المتبرعين في اليمن وكن سبباً في حياة شخص آخر اليوم. التسجيل لن يستغرق أكثر من دقيقتين.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="bg-primary text-white text-lg px-12 py-5 rounded-xl font-bold hover:brightness-125 transition-all shadow-2xl">
+                            سجل الآن كمتبرع
+                        </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 text-lg px-12 py-5 rounded-xl font-bold hover:bg-white/20 transition-all">
+                            تواصل مع الدعم
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 py-12 max-w-7xl mx-auto rtl">
+<div class="flex flex-col gap-4">
+<h3 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">نبض الحياة</h3>
+<p class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed">
+                    منصة يمنية تهدف إلى تنظيم وتسهيل عملية التبرع بالدم وربط المحتاجين بالمتبرعين بشكل فعال وسريع في جميع المحافظات.
+                </p>
+<div class="flex gap-4 mt-2">
+<a class="text-red-700 dark:text-red-500 transition-opacity hover:opacity-80" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="text-red-700 dark:text-red-500 transition-opacity hover:opacity-80" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-sm font-bold text-zinc-900 dark:text-zinc-100 uppercase tracking-wider">روابط سريعة</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm hover:text-red-700 dark:hover:text-red-300 underline-offset-4 hover:underline" href="#">الخصوصية</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm hover:text-red-700 dark:hover:text-red-300 underline-offset-4 hover:underline" href="#">الشروط</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm hover:text-red-700 dark:hover:text-red-300 underline-offset-4 hover:underline" href="#">الأسئلة الشائعة</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm hover:text-red-700 dark:hover:text-red-300 underline-offset-4 hover:underline" href="#">مركز المساعدة</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-sm font-bold text-zinc-900 dark:text-zinc-100 uppercase tracking-wider">تواصل مباشر</h4>
+<p class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm">
+                    للحالات الطارئة جداً يمكنكم التواصل عبر الرقم المجاني:
+                </p>
+<p class="text-2xl font-bold text-red-700 dark:text-red-500">800-DONATE</p>
+<p class="text-zinc-400 text-xs mt-4">© 2024 نبض الحياة - منصة التبرع بالدم في اليمن. جميع الحقوق محفوظة.</p>
+</div>
+</div>
+</footer>
+<!-- FAB (Suppressed on Home according to logic, but since it's a critical action for this landing, we could include it if desired. Suppressing per instructions to keep design focused). -->
+</body></html>

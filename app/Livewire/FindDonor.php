@@ -53,8 +53,9 @@ class FindDonor extends Component
         }
 
         if ($this->isNearMe && $this->userLat && $this->userLng) {
-            // Haversine Formula to find donors within range / ordered by distance
+            // Haversine Formula to find donors within 50km range and ordered by distance
             $query->selectRaw("*, (6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude)))) AS distance", [$this->userLat, $this->userLng, $this->userLat])
+                  ->having('distance', '<=', 50) // Only show donors within 50km
                   ->orderBy('distance', 'asc');
         } else {
             $query->orderBy('id', 'desc');

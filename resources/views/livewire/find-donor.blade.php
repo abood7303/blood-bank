@@ -1,7 +1,7 @@
 <div>
     <main class="mt-20">
         <!-- Hero Header -->
-        <header class="mb-12 space-y-4">
+        <header class="mb-12 space-y-4 mr-10">
             <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface leading-tight">ابحث عن <span class="text-primary">أمل جديد</span></h1>
             <p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">منصة "نبض الحياة" تربطك بآلاف المتبرعين المسجلين في جميع أنحاء اليمن. اختر فصيلة الدم والمدينة لبدء البحث.</p>
         </header>
@@ -77,7 +77,7 @@
 
         <!-- Results Section -->
         <div class="flex items-center justify-between mb-8">
-            <h2 class="text-2xl font-bold flex items-center gap-3">
+            <h2 class="text-2xl font-bold flex items-center gap-3 mr-10">
                 نتائج البحث 
                 <span class="text-sm font-normal text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">({{ $donors->total() }} متبرع متاح)</span>
             </h2>
@@ -144,7 +144,7 @@
 
         <!-- Map Integration Section -->
         <div class="mt-20">
-            <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">
+            <h3 class="text-2xl font-bold mb-6 flex items-center gap-2 mr-10">
                 <span class="material-symbols-outlined text-primary">map</span>
                 توزيع المتبرعين على الخريطة
             </h3>

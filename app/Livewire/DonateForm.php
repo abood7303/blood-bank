@@ -28,6 +28,14 @@ class DonateForm extends Component
         'availability' => 'boolean',
     ];
 
+    protected $messages = [
+        'name.required' => 'يرجى إدخال الاسم الكامل.',
+        'name.min' => 'الاسم يجب أن لا يقل عن 3 أحرف.',
+        'phone.required' => 'يرجى إدخال رقم الهاتف للتواصل.',
+        'phone.min' => 'رقم الهاتف غير مكتمل.',
+        'blood_type.required' => 'يرجى اختيار فصيلة الدم.',
+    ];
+
     public function save()
     {
         $this->validate();

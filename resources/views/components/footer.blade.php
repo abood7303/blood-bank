@@ -1,7 +1,10 @@
 <footer class="w-full border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 mt-20">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 py-12 max-w-7xl mx-auto rtl">
         <div class="flex flex-col gap-4">
-            <h3 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">نبض الحياة</h3>
+            <div class="flex items-center gap-3">
+                <img src="{{ asset('images/logo.png') }}" alt="نبض الحياة" class="h-10 w-auto object-contain">
+                <h3 class="text-lg font-bold text-zinc-900 dark:text-zinc-100 italic">نبض الحياة</h3>
+            </div>
             <p class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm leading-relaxed">
                 منصة يمنية تهدف إلى تنظيم وتسهيل عملية التبرع بالدم وربط المحتاجين بالمتبرعين بشكل فعال وسريع في جميع المحافظات.
             </p>
@@ -28,8 +31,8 @@
             <p class="text-zinc-500 dark:text-zinc-400 font-['Inter'] text-sm">
                 للحالات الطارئة جداً يمكنكم التواصل عبر الرقم المجاني:
             </p>
-            <p class="text-2xl font-bold text-red-700 dark:text-red-500">800-DONATE</p>
-            <p class="text-zinc-400 text-xs mt-4">© 2024 نبض الحياة - منصة التبرع بالدم في اليمن. جميع الحقوق محفوظة.</p>
+            <p class="text-2xl font-bold text-red-700 dark:text-red-500">00966501371564</p>
+            <p class="text-zinc-400 text-xs mt-4">© 2026 نبض الحياة - منصة التبرع بالدم في اليمن. جميع الحقوق محفوظة.</p>
         </div>
     </div>
 </footer>
